@@ -2,20 +2,26 @@
   "num": 10,
   "title": "A Shucking Good Time",
   "air_at": "2026-12-03T20:00:00-05:00",
-  "posted": false,
-  "challenge_win": null,
-  "service_win": null,
-  "nominated": [],
+  "posted": true,
+  "challenge_win": "blue",
+  "service_win": "blue",
+  "nominated": [
+    "mike",
+    "sandra"
+  ],
   "ejected": [],
-  "eliminated": [],
+  "eliminated": [
+    "sandra"
+  ],
   "quit": [],
   "switched": [],
   "black_jacket": [],
   "final2": [],
   "winner": null,
   "bonus": {},
-  "notes": "Upcoming episode. Not aired yet. Air date from TVmaze's season guide.",
+  "notes": "Blue won the seafood challenge on a tiebreak (Jonny G.'s dish) and went oyster farming in Rhode Island, then narrowly beat red at dinner service. Red nominated Mike and Sandra, and Ramsay sent home Connecticut's Sandra after a lobster mistake during service.",
   "sources": [
-    "https://www.tvmaze.com/seasons/201894/hells-kitchen-season-25/episodeguide"
+    "https://moviedelic.com/hells-kitchen-season-25-episode-10-recap/",
+    "https://www.diningandcooking.com/2914032/ct-resident-eliminated-on-newest-episode-of-ct-filmed-hells-kitchen/"
   ]
 }
