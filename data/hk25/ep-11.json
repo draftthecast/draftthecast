@@ -2,20 +2,26 @@
   "num": 11,
   "title": "Peril on the Palate",
   "air_at": "2026-12-10T20:00:00-05:00",
-  "posted": false,
-  "challenge_win": null,
+  "posted": true,
+  "challenge_win": "red",
   "service_win": null,
-  "nominated": [],
+  "nominated": [
+    "dylan",
+    "nadia"
+  ],
   "ejected": [],
-  "eliminated": [],
+  "eliminated": [
+    "dylan"
+  ],
   "quit": [],
   "switched": [],
   "black_jacket": [],
   "final2": [],
   "winner": null,
   "bonus": {},
-  "notes": "Upcoming episode. Not aired yet. Air date from TVmaze's season guide.",
+  "notes": "Red won the annual blind taste test 7-6 and went horseback riding with a barbecue lunch, while blue deep-cleaned the dining room. At charity night service (HELP USA and Connecticut Children's), Dylan and Nadia were nominated and Ramsay sent Dylan home; seven chefs remain and now compete as individuals. Sources don't name a service winner, so service_win is left empty.",
   "sources": [
-    "https://www.tvmaze.com/seasons/201894/hells-kitchen-season-25/episodeguide"
+    "https://moviedelic.com/hells-kitchen-season-25-episode-11-recap/",
+    "https://wisevoter.com/world/us/2026/12/11/ramsay-eliminates-dylan-duffy-hells-kitchen"
   ]
 }
