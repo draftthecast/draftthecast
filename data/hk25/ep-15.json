@@ -1,7 +1,7 @@
 {
   "num": 15,
   "title": null,
-  "air_at": "2027-01-28T20:00:00-05:00",
+  "air_at": "2027-02-04T20:00:00-05:00",
   "posted": false,
   "challenge_win": null,
   "service_win": null,
@@ -14,8 +14,10 @@
   "final2": [],
   "winner": null,
   "bonus": {},
-  "notes": "Upcoming episode. Not aired yet. Air date from TVmaze season guide.",
+  "notes": "Upcoming episode. Not aired yet. Moved back a week when episode 12 moved from Dec 17 to Jan 14.",
   "sources": [
-    "https://www.tvmaze.com/seasons/201894/hells-kitchen-season-25/episodeguide"
+    "https://seriesreminder.com/series/hells-kitchen-us",
+    "https://seasontracker.tv/show/hell-s-kitchen-2370",
+    "https://adigitalboom.com/culture/hells-kitchen-season-25"
   ]
 }

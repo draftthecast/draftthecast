@@ -1,7 +1,7 @@
 {
   "num": 12,
   "title": null,
-  "air_at": "2026-12-17T20:00:00-05:00",
+  "air_at": "2027-01-14T20:00:00-05:00",
   "posted": false,
   "challenge_win": null,
   "service_win": null,
@@ -14,8 +14,11 @@
   "final2": [],
   "winner": null,
   "bonus": {},
-  "notes": "Upcoming episode. Not aired yet. Air date from TVmaze's season guide.",
+  "notes": "Upcoming episode. Not aired yet. It did not air Dec 17, 2026 as first listed: the season is on a holiday break and returns Jan 14, 2027.",
   "sources": [
-    "https://www.tvmaze.com/seasons/201894/hells-kitchen-season-25/episodeguide"
+    "https://seriesreminder.com/series/hells-kitchen-us",
+    "https://seasontracker.tv/show/hell-s-kitchen-2370",
+    "https://www.tvguide.com/tvshows/hells-kitchen/episodes/1030322625/",
+    "https://adigitalboom.com/culture/hells-kitchen-season-25"
   ]
 }
